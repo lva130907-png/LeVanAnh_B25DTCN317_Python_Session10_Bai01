@@ -1,3 +1,33 @@
+"""
+Input
+    choice: lựa chọn menu (string)
+    product_id: mã sản phẩm (string)
+    product_name: tên sản phẩm (string)
+    quantity, price, new_quantity: số lượng, đơn giá (string → int)
+Output
+    Hiển thị danh sách giỏ hàng
+    Tổng số lượng, tổng tiền
+    Thông báo thêm / sửa / xóa thành công hoặc lỗi dữ liệu
+Đề xuất giải pháp
+    Dùng list để lưu giỏ hàng
+    Dùng:
+        append() để thêm sản phẩm
+        remove() để xóa
+        enumerate() để đánh số thứ tự
+        isdigit() để kiểm tra dữ liệu số
+    Kiểm tra tính hợp lệ...
+Các bước:
+    Hiển thị menu
+    Người dùng chọn chức năng
+    Thực hiện:
+        Xem giỏ hàng
+        Thêm sản phẩm
+        Cập nhật số lượng
+        Xóa sản phẩm
+    Lặp lại đến khi chọn thoát
+
+"""
+
 cart_items = [
     ["P001", "Dien thoai iPhone 15", 1, 25000000],
     ["P002", "Op lung Silicon", 2, 150000]
